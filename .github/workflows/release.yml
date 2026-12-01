@@ -24,7 +24,7 @@ jobs:
           python-version: "3.12"
       # The same pinned toolchain as the sdk-typescript job in ci.yml: `pnpm run ci` runs `cargo fmt --check` and
       # clippy with -D warnings.
-      - uses: dtolnay/rust-toolchain@1.96.0
+      - uses: dtolnay/rust-toolchain@1.120.0
         with:
           components: rustfmt, clippy
       - run: pnpm install --frozen-lockfile

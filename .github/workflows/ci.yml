@@ -42,7 +42,7 @@ jobs:
       # Pinned to Rust 1.96.0, the toolchain the full gate was last verified with locally. `lint:rust` runs
       # `cargo fmt --check` and clippy with -D warnings, so new lints or warnings in a later stable release would fail
       # this job before any TypeScript test runs. Change it deliberately, together with the local toolchain.
-      - uses: dtolnay/rust-toolchain@1.96.0
+      - uses: dtolnay/rust-toolchain@1.120.0
         with:
           components: rustfmt, clippy
       - run: pnpm install --frozen-lockfile
@@ -71,7 +71,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # The same pinned toolchain as the sdk-typescript job: clippy runs with -D warnings.
-      - uses: dtolnay/rust-toolchain@1.96.0
+      - uses: dtolnay/rust-toolchain@1.120.0
         with:
           components: rustfmt, clippy
       - working-directory: reference-implementations/rust
