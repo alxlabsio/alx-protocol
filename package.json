@@ -71,7 +71,7 @@
     "@mermaid-js/mermaid-cli": "11.16.0",
     "@noble/curves": "1.8.1",
     "@noble/ed25519": "3.1.0",
-    "@noble/secp256k1": "3.1.0",
+    "@noble/secp256k1": "3.3.0",
     "@stryker-mutator/core": "9.6.1",
     "@types/node": "20.17.6",
     "ajv": "8.20.0",
